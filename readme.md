@@ -2,9 +2,9 @@
 
 > A lightweight, serverless CRUD web form that stores project records in JsonPowerDB, built with HTML, Bootstrap, jQuery, and the JPDB REST API — no server-side code.
 
-![Dashboard](/screenshots/Dashboard)
-![UI](/screenshots/UI)
-![Database](/screenshots/Database)
+![Dashboard](screenshots/Dashboard)
+![UI](screenshots/UI)
+![Database](screenshots/Database)
 
 
 A single-page application that manages project records — create new projects and update existing ones — directly against a JsonPowerDB instance. The entire CRUD flow runs from the browser using the official `jpdb-commons.js` helpers, with no backend and no database installation. Built as a micro-project for the Login2Xplore JsonPowerDB program.
